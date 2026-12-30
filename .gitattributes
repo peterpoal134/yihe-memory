@@ -1,0 +1,12 @@
+# Use the same bytes in the executable and the packaged Python provider.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.py text eol=lf
+*.rs text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.cs text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.html text eol=lf
+*.css text eol=lf

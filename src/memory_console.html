@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>{{TITLE}} · 忆核</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--surface:#131d32;--panel:#10192b;--stroke:#2a3958;--text:#edf3ff;--sub:#b0bdcf;--accent:#abceff;--lilac:#c8b8ff;--mono:"Cascadia Mono",Consolas,monospace}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 60% 0,#1d2a53 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.68 "Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif}a{color:var(--accent)}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.skip{position:absolute;left:16px;top:10px;z-index:2;background:#1b2f55;padding:8px 15px;transform:translateY(-150%)}.skip:focus{transform:translateY(0)}
+.shell{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:100vh;max-width:1500px;margin:auto}.sidebar{background:#0e1729;border-right:1px solid var(--stroke);padding:30px 18px}.logo{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-size:22px;font-weight:700;letter-spacing:.08em}.logo::before{content:"";width:23px;height:23px;border:2px solid #a3bcff;border-radius:7px;background:linear-gradient(135deg,#416ca4,#5b488a);box-shadow:0 0 14px #a6b2f350}.build{margin:8px 0 23px;color:var(--sub);font:12px/1.5 var(--mono)}nav{display:grid;gap:5px}nav a{padding:9px 11px;border:1px solid transparent;border-radius:9px;display:flex;gap:9px;text-decoration:none;color:var(--sub);align-items:center}nav a:hover{background:#182644;color:var(--text)}nav a[aria-current="page"]{background:#20385d;border-color:#365784;color:#e1f0ff}nav small{font:11px var(--mono);color:var(--accent)}
+main{padding:31px clamp(22px,4vw,62px) 60px;min-width:0}.masthead{border-bottom:1px solid var(--stroke);margin-bottom:22px;padding-bottom:19px}.kicker{margin:0 0 7px;color:var(--lilac);font:700 12px var(--mono);letter-spacing:.14em}h1{margin:0;font-size:clamp(30px,5vw,42px);line-height:1.25}.intro{margin:8px 0 0;color:var(--sub)}.content{display:grid;gap:14px;align-items:start;min-width:0}
+.content section,.content article,.panel,.card{border:1px solid var(--stroke);background:var(--surface);border-radius:13px;padding:16px 19px;min-width:0}.content section h2:first-child,.content article h2:first-child,.content p:first-child{margin-top:0}.content section :last-child,.content article :last-child{margin-bottom:0}h2{margin:0 0 8px;font-size:20px;line-height:1.4}h3{margin:0 0 6px;font-size:16px}p{margin:6px 0 12px;overflow-wrap:anywhere}.muted,small{color:var(--sub)}.badge{display:inline-block;border:1px solid #40577c;border-radius:999px;padding:1px 8px;background:#1b2e4b;color:var(--accent);font-size:12px}.actions{display:flex;flex-wrap:wrap;gap:8px}
+form{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}label{color:var(--sub)}input,select,textarea,button{border:1px solid #40577c;border-radius:8px;background:#0c1628;padding:7px 10px;color:var(--text);font:inherit;max-width:100%}textarea{min-height:86px}button,.button{background:#284573;color:var(--text);cursor:pointer}button:hover,.button:hover{background:#365c94}.button{display:inline-block;border:1px solid #5470a0;border-radius:8px;padding:7px 10px;text-decoration:none}
+table{border-collapse:collapse;width:100%;text-align:left}th,td{border-bottom:1px solid var(--stroke);padding:8px 9px;vertical-align:top;overflow-wrap:anywhere}th{color:var(--accent)}code,pre{font-family:var(--mono);overflow-wrap:anywhere;white-space:pre-wrap;color:#d7ddff}details{padding:8px 0}summary{cursor:pointer;color:var(--accent)}
+@media(max-width:760px){.shell{display:block}.sidebar{border-right:0;border-bottom:1px solid var(--stroke);padding:15px}.build{margin:4px 0 10px}nav{grid-template-columns:repeat(auto-fit,minmax(108px,1fr));gap:4px}nav a{padding:5px 7px}main{padding:19px 15px 36px}}
+.brain-figure{margin:0;min-width:0;padding:13px;border:1px solid var(--stroke);background:var(--panel);border-radius:15px}.brain-map{display:block;width:100%;height:auto;aspect-ratio:1100/529}.brain-figure figcaption{padding:10px 8px 0;color:var(--sub);font-size:13px}.brain-map a:hover circle{stroke-width:2.8}.brain-rows details{padding:10px 0;border-bottom:1px solid var(--stroke)}.brain-rows details:last-child{border-bottom:0}.brain-rows details:target{padding:10px;outline:2px solid var(--accent);border-radius:9px;scroll-margin-top:16px}.brain-rows details p{padding-left:18px}.brain-rows .badge{margin-right:4px}
+.home-spotlight{background:radial-gradient(ellipse at 85% 10%,#27496b80,transparent 60%),linear-gradient(125deg,#182e53,#201c40)!important;border-color:#365b80!important;box-shadow:inset 0 1px 0 #b3d2ff18;padding:22px 25px!important}.home-spotlight h2{font-size:clamp(23px,3.3vw,30px);margin:3px 0 13px}.home-spotlight small{color:#b7dbff;font:700 12px var(--mono);letter-spacing:.13em}.home-spotlight input{width:min(400px,100%)}.home-spotlight label{width:100%;font-size:13px}.home-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(7px,2vw,15px)}.home-metrics a{display:flex;align-items:flex-start;flex-direction:column;padding:12px clamp(8px,2vw,18px);color:var(--sub);background:var(--surface);border:1px solid var(--stroke);border-radius:12px;text-decoration:none}.home-metrics a:hover{border-color:#6c8cbb}.home-metrics strong{font:700 clamp(24px,3.2vw,38px)/1.2 var(--mono);color:#dce7ff;letter-spacing:-.05em}.home-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-width:0}.home-grid article{margin:8px 0;background:#101a30}.home-excerpt{margin-top:12px;padding-top:11px;border-top:1px solid var(--stroke)}.home-excerpt h3{display:inline;margin-left:7px}.home-excerpt p{margin:5px 0}.home-excerpt a{font-size:13px}
+@media(max-width:850px){.home-grid{grid-template-columns:1fr}.home-metrics a{font-size:12px}}
+.chat-thread{display:grid;gap:10px;min-width:0}.chat-thread article{max-width:min(100%,820px);margin:0;padding:11px 15px}.chat-thread p{white-space:pre-wrap;overflow-wrap:anywhere}.chat-user{justify-self:end;background:#20375b!important}.chat-assistant{justify-self:start;background:#14233a!important}
+.ix-head,.ix-form{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.ix-form{align-items:end;margin:18px 0}.ix-form label{flex:1 1 230px;min-width:0}.ix-form select{width:100%;margin-top:7px}.ix-form button{margin:0;min-height:42px}
+.ix-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:10px;margin:16px 0}
+.ix-grid div{padding:12px 14px;background:var(--panel);border-radius:10px;color:var(--sub);font-size:13px}
+.ix-grid strong{display:block;margin-top:3px;color:var(--text);font:600 19px/1.5 var(--mono)}
+.index-line{display:flex;gap:12px;align-items:center;margin:9px 0;font-size:14px}.index-line progress{flex:1;min-width:0;height:9px;accent-color:#7cd5bf}.index-line b{font:14px var(--mono)}.ix-head a{font-size:14px}.ix-head h2{margin:0}
+</style>
+{{EXPLORER_ASSETS}}
+</head>
+<body class="{{EXPLORER_CLASS}}">
+<a class="skip" href="#main">跳到正文</a>
+<div class="shell">
+<aside class="sidebar">
+<a class="logo" href="/?scope={{SCOPE}}">忆核</a>
+<p class="build">YIHE / {{VERSION}}</p>
+<nav aria-label="主导航">
+<a href="/?scope={{SCOPE}}"{{ACTIVE_HOME}}><small>01</small>首页</a>
+{{OWNER_CHAT}}
+<a href="/conversations?scope={{SCOPE}}"{{ACTIVE_CONVERSATIONS}}><small>02</small>原话</a>
+<a href="/knowledge?scope={{SCOPE}}"{{ACTIVE_KNOWLEDGE}}><small>03</small>长期记忆</a>
+<a href="/recall?scope={{SCOPE}}"{{ACTIVE_RECALL}}><small>04</small>智能检索</a>
+<a href="/brain?scope={{SCOPE}}"{{ACTIVE_BRAIN}}><small>05</small>记忆地图</a>
+<a href="/settings?scope={{SCOPE}}"{{ACTIVE_SETTINGS}}><small>06</small>角色与约定</a>
+<a href="/goals?scope={{SCOPE}}"{{ACTIVE_GOALS}}><small>07</small>长期目标</a>
+<a href="/execution?scope={{SCOPE}}"{{ACTIVE_TASKS}}><small>08</small>任务与回执</a>
+<a href="/ops?scope={{SCOPE}}"{{ACTIVE_OPS}}><small>09</small>后台运行</a>
+<a href="/retrieval?scope={{SCOPE}}"{{ACTIVE_INDEX}}><small>10</small>检索与索引</a>
+<a href="/agents"{{ACTIVE_AGENTS}}><small>11</small>智能体接入</a>
+</nav>
+</aside>
+<main id="main">
+<header class="masthead">
+<p class="kicker">YIHE / MEMORY CONSOLE</p>
+<h1>{{TITLE}}</h1>
+<p class="intro">{{INTRO}}</p>
+</header>
+<div class="content">
+{{CONTENT}}
+</div>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "python.zip": [
+    "https://www.python.org/ftp/python/3.11.9/python-3.11.9-embed-amd64.zip",
+    "009d6bf7e3b2ddca3d784fa09f90fe54336d5b60f0e0f305c37f400bf83cfd3b"
+  ],
+  "onnxruntime-1.23.2-cp311-cp311-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/3a/db/1b4a62e23183a0c3fe441782462c0ede9a2a65c6bbffb9582fab7c7a0d38/onnxruntime-1.23.2-cp311-cp311-win_amd64.whl",
+    "902c756d8b633ce0dedd889b7c08459433fbcf35e9c38d1c03ddc020f0648c6e"
+  ],
+  "numpy-2.3.5-cp311-cp311-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/aa/44/9fe81ae1dcc29c531843852e2874080dc441338574ccc4306b39e2ff6e59/numpy-2.3.5-cp311-cp311-win_amd64.whl",
+    "a414504bef8945eae5f2d7cb7be2d4af77c5d1cb5e20b296c2c25b61dff2900c"
+  ],
+  "tokenizers-0.20.3-cp311-none-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/75/68/1b4f928b15a36ed278332ac75d66d7eb65d865bf344d049c452c18447bf9/tokenizers-0.20.3-cp311-none-win_amd64.whl",
+    "88301aa0801f225725b6df5dea3d77c80365ff2362ca7e252583f2b4809c4cc0"
+  ]
+}
